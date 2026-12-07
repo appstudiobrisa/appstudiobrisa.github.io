@@ -4,6 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Brisa App Studio</title>
+<link rel="icon" type="image/png" href="img/icone-256.png">
+<link rel="apple-touch-icon" href="img/icone-256.png">
 <style>
   :root { color-scheme: light dark; }
   body {
@@ -15,21 +17,28 @@
     color: #1a1a1a;
     background: #ffffff;
   }
+  a { color: #176fb3; }
+  h1 { margin: 0 0 8px; line-height: 0; }
+  h1 img { width: 100%; max-width: 360px; height: auto; }
+  h2 { font-size: 1.25rem; margin-top: 2rem; }
+  .app { border: 1px solid #ddd; border-radius: 10px; padding: 16px 20px; margin: 12px 0; }
+  .app h3 { margin: 0 0 4px; font-size: 1.05rem; }
+  .app p { margin: 4px 0; }
   @media (prefers-color-scheme: dark) {
     body { color: #e8e8e8; background: #121212; }
     a { color: #6fb1ff; }
     .app { border-color: #333; }
   }
-  h1 { font-size: 1.6rem; margin-top: 0; }
-  h2 { font-size: 1.25rem; margin-top: 2rem; }
-  .app { border: 1px solid #ddd; border-radius: 10px; padding: 16px 20px; margin: 12px 0; }
-  .app h3 { margin: 0 0 4px; font-size: 1.05rem; }
-  .app p { margin: 4px 0; }
 </style>
 </head>
 <body>
 
-<h1>Brisa App Studio</h1>
+<h1>
+  <picture>
+    <source srcset="img/logo-branco.svg" media="(prefers-color-scheme: dark)">
+    <img src="img/logo.svg" alt="Brisa App Studio" width="360" height="77">
+  </picture>
+</h1>
 <p>Aplicativos simples e úteis para o dia a dia. / Simple, useful apps for everyday life.</p>
 
 <h2>Aplicativos / Apps</h2>
